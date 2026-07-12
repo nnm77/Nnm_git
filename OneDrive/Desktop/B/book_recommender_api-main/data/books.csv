@@ -1,0 +1,31 @@
+id,title,author,genre,description
+1,Hands-On Machine Learning,Aurelien Geron,Machine Learning,A practical guide to building ML systems using Scikit-Learn Keras and TensorFlow with hands on code examples for beginners and practitioners
+2,Deep Learning,Ian Goodfellow,Machine Learning,A comprehensive mathematical treatment of neural networks covering optimization regularization and generative models for graduate level study
+3,Pattern Recognition and Machine Learning,Christopher Bishop,Machine Learning,A rigorous introduction to probabilistic approaches in pattern recognition covering Bayesian methods and graphical models
+4,The Hundred Page Machine Learning Book,Andriy Burkov,Machine Learning,A concise summary of core machine learning concepts designed to be read in a single sitting for quick reference
+5,Python for Data Analysis,Wes McKinney,Data Science,A practical guide to using pandas and numpy for cleaning transforming and analyzing structured data in Python
+6,Storytelling with Data,Cole Nussbaumer Knaflic,Data Science,A guide to effective data visualization and communicating insights clearly through well designed charts and narratives
+7,Designing Data Intensive Applications,Martin Kleppmann,Systems,An in depth exploration of the principles behind reliable scalable and maintainable backend data systems
+8,Database Internals,Alex Petrov,Systems,A deep dive into how distributed databases and storage engines work under the hood covering indexing and replication
+9,Clean Code,Robert Martin,Programming,A guide to writing readable maintainable software with principles for naming functions and organizing code
+10,The Pragmatic Programmer,David Thomas,Programming,Practical advice for software developers on career growth debugging automation and building robust systems
+11,Fluent Python,Luciano Ramalho,Programming,An advanced guide to writing idiomatic Python code covering data structures iterators and concurrency
+12,Building Microservices,Sam Newman,Systems,A guide to designing independently deployable services covering communication patterns testing and deployment strategies
+13,Grokking Algorithms,Aditya Bhargava,Computer Science,An illustrated beginner friendly introduction to common algorithms and data structures with simple explanations
+14,Introduction to Algorithms,Thomas Cormen,Computer Science,A comprehensive rigorous textbook covering algorithm design analysis and complexity used widely in university courses
+15,Operating Systems Three Easy Pieces,Remzi Arpaci-Dusseau,Computer Science,A clear explanation of operating system concepts including virtualization concurrency and persistence with practical examples
+16,Neural Networks and Deep Learning,Michael Nielsen,Machine Learning,An accessible online style introduction to neural networks explaining backpropagation and gradient descent intuitively
+17,Reinforcement Learning An Introduction,Richard Sutton,Machine Learning,The foundational textbook on reinforcement learning covering Markov decision processes value functions and policy learning
+18,Data Science from Scratch,Joel Grus,Data Science,An introduction to data science fundamentals implementing algorithms from first principles using plain Python
+19,Practical Statistics for Data Scientists,Peter Bruce,Data Science,A guide to essential statistical concepts and methods needed for exploratory data analysis and modeling
+20,System Design Interview,Alex Xu,Systems,A guide to designing large scale distributed systems with case studies on caching load balancing and sharding
+21,Site Reliability Engineering,Betsy Beyer,Systems,Google's approach to running large scale production systems covering monitoring incident response and automation
+22,Automate the Boring Stuff with Python,Al Sweigart,Programming,A beginner friendly guide to using Python for practical automation tasks like web scraping and file handling
+23,Cracking the Coding Interview,Gayle McDowell,Computer Science,A collection of coding interview questions and solutions covering data structures algorithms and problem solving strategies
+24,The Elements of Statistical Learning,Trevor Hastie,Machine Learning,An advanced statistical treatment of supervised and unsupervised learning methods with rigorous mathematical foundations
+25,Machine Learning Yearning,Andrew Ng,Machine Learning,Practical strategies for structuring machine learning projects and diagnosing model performance issues
+26,Kafka The Definitive Guide,Neha Narkhede,Systems,A comprehensive guide to building event streaming applications using Apache Kafka covering architecture and operations
+27,Web Scalability for Startup Engineers,Artur Ejsmont,Systems,Practical strategies for scaling web applications covering caching database sharding and asynchronous processing
+28,Effective Python,Brett Slatkin,Programming,A collection of specific actionable ways to write better more Pythonic code across various topics
+29,Natural Language Processing with Python,Steven Bird,Machine Learning,An introduction to processing and analyzing human language data using the NLTK library and Python
+30,The Data Warehouse Toolkit,Ralph Kimball,Data Science,A guide to dimensional modeling techniques for designing effective data warehouses and analytics systems
